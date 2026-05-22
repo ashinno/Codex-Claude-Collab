@@ -26,6 +26,21 @@ If that command is not found, install Claude Code first and make sure the `claud
 
 ### 2. Install The Skill
 
+Install with `npx`:
+
+```bash
+npx github:ashinno/Codex-Claude-Collab
+```
+
+If you already installed with `npx`, run the same command again to update:
+
+```bash
+npx github:ashinno/Codex-Claude-Collab
+```
+
+<details>
+<summary>Manual git install</summary>
+
 Clone this repo into your Codex skills directory:
 
 ```bash
@@ -40,6 +55,8 @@ If you already cloned it before, update it instead:
 cd "${CODEX_HOME:-$HOME/.codex}/skills/codex-claude-collab"
 git pull
 ```
+
+</details>
 
 ### 3. Verify The Install
 

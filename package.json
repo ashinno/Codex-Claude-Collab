@@ -1,0 +1,16 @@
+{
+  "name": "codex-claude-collab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Install the Codex Claude Collab skill for Codex and Claude Code workflows.",
+  "bin": {
+    "codex-claude-collab": "./scripts/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "agents",
+    "references",
+    "scripts",
+    "README.md"
+  ]
+}
