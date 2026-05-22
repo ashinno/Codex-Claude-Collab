@@ -12,7 +12,19 @@ Codex plans the work, delegates implementation to Claude Code Sonnet or Opus, th
 - Keeps Codex responsible for final review, verification, and user response.
 - Provides handoff and follow-up templates for Codex -> Claude -> Codex loops.
 
-## Install
+## Installation
+
+### 1. Check Requirements
+
+Make sure Claude Code is installed and available on your `PATH`:
+
+```bash
+claude --version
+```
+
+If that command is not found, install Claude Code first and make sure the `claude` command works in your terminal.
+
+### 2. Install The Skill
 
 Clone this repo into your Codex skills directory:
 
@@ -22,7 +34,25 @@ git clone https://github.com/ashinno/Codex-Claude-Collab.git \
   "${CODEX_HOME:-$HOME/.codex}/skills/codex-claude-collab"
 ```
 
-Then invoke it in Codex:
+If you already cloned it before, update it instead:
+
+```bash
+cd "${CODEX_HOME:-$HOME/.codex}/skills/codex-claude-collab"
+git pull
+```
+
+### 3. Verify The Install
+
+Confirm the skill files are present:
+
+```bash
+ls "${CODEX_HOME:-$HOME/.codex}/skills/codex-claude-collab/SKILL.md"
+python3 "${CODEX_HOME:-$HOME/.codex}/skills/codex-claude-collab/scripts/claude_realtime_delegate.py" --help
+```
+
+### 4. Use It In Codex
+
+Restart Codex if it was already running, then invoke the skill:
 
 ```text
 Use $codex-claude-collab to coordinate a Codex plan, Claude implementation, and Codex review loop.
