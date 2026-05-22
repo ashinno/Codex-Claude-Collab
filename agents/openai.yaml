@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Claude Collab"
+  short_description: "Coordinate Codex reviews with Claude execution"
+  default_prompt: "Use $codex-claude-collab to coordinate a Codex plan, Claude implementation, and Codex review loop."
