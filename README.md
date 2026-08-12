@@ -1,3 +1,5 @@
+
+
 # Codex Claude Collab
 
 A Codex skill for coordinating a real-time Codex and Claude Code workflow.
@@ -79,6 +81,7 @@ Use $codex-claude-collab to coordinate a Codex plan, Claude implementation, and 
 
 - Codex with local skills support.
 - Claude Code installed and available as `claude` on `PATH`.
+- Python 3 installed and available as `python3` on `PATH`.
 
 ## Safety Boundary
 
